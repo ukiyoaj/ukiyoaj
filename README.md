@@ -2,7 +2,7 @@
 
 Étudiant en BUT informatique à l'IUT de Bordeaux. Je fais des sites, des jeux, des robots et un assistant vocal.
 
-**[Mon portfolio](https://ukiyoaj.github.io)** · [LinkedIn](https://www.linkedin.com/in/amine-jebali-888993399) · [English version](https://ukiyoaj.github.io/en/)
+**[Mon portfolio](https://ukiyoaj.github.io)** · [LinkedIn](https://www.linkedin.com/in/aminejebali) · [English version](https://ukiyoaj.github.io/en/)
 
 ### À essayer en ligne
 
