@@ -1,42 +1,27 @@
-# Hi, I'm Amine 👋
+## Amine Jebali
 
-Computer Science student (**BUT Informatique**) at **IUT de Bordeaux**, France.
-I like building things that mix software and the real world: AI assistants, web apps, robots and my own home server.
+Étudiant en BUT informatique à l'IUT de Bordeaux. Je fais des sites, des jeux, des robots et un assistant vocal.
 
-- 🎙️ Currently building **[JARVIS](https://github.com/ukiyoaj/jarvis)**, my personal AI voice assistant (Windows + iPhone)
-- 🌐 Portfolio: **[ukiyoaj.github.io](https://ukiyoaj.github.io)**
-- 🌱 Learning: Python, web development, networks & self-hosting
-- 💼 Open to internships and student projects
+**[Mon portfolio](https://ukiyoaj.github.io)** · [LinkedIn](https://www.linkedin.com/in/amine-jebali-888993399) · [English version](https://ukiyoaj.github.io/en/)
 
-## 🚀 Featured project
+### À essayer en ligne
 
-### [J.A.R.V.I.S](https://github.com/ukiyoaj/jarvis) — personal AI voice assistant
-Morning briefing (classes, exams, reminders, email, news), iPhone calendar sync via iCloud, Obsidian reminders, remote access from my iPhone with Tailscale and Siri Shortcuts, hand-gesture control and an Iron Man-style web UI.
+| Projet | Ce que c'est | Liens |
+| --- | --- | --- |
+| **Gaucho** | Site d'un traiteur argentin en Aquitaine, avec demande de devis | [Ouvrir le site](https://gaucho-aquitaine.fr) |
+| **Ukiyo** | Petit monde ouvert en caractères ASCII, jouable sur ordi et téléphone | [Jouer](https://ukiyoaj.github.io/asciGame/) · [Code](https://github.com/ukiyoaj/asciGame) |
+| **JARVIS** | Mon assistant vocal : briefing du matin, calendrier iPhone, rappels Obsidian | [Code](https://github.com/ukiyoaj/jarvis) |
+| **Essaim lumineux** | Des milliers de traits de lumière qui suivent la souris (WebGL) | [Démo](https://ukiyoaj.github.io/essaim-lumineux/) · [Code](https://github.com/ukiyoaj/essaim-lumineux) |
+| **Chantier en direct** | Des curseurs qui construisent une page web sous tes yeux | [Démo](https://ukiyoaj.github.io/chantier-en-direct/) · [Code](https://github.com/ukiyoaj/chantier-en-direct) |
 
-`Python` `JavaScript` `Groq` `Ollama` `MediaPipe` `CalDAV` `Tailscale`
+### En cours
 
-## 🛠️ Other things I build
+- Un jeu en monde ouvert sous Unreal Engine 5, dans l'univers de mon manga
+- COMBO, une appli de mode (dressing virtuel, tenues proposées par IA, revente)
+- Un écran volumétrique à LED qui tourne, piloté par un ESP32
+- Un robot qui surveille une plante et m'alerte sur mon téléphone
+- Un serveur maison sous Ubuntu Server avec Docker
 
-- 👕 **COMBO** — fashion app: virtual wardrobe, AI outfit ideas, social feed and marketplace
-- 🔮 **Volumetric display** — Iron Man-style "hologram" with spinning LEDs and an ESP32
-- 🤖 **Robotics** — Arduino obstacle-avoiding car and a connected plant-care sensor
-- 🖥️ **Home server** *(in progress)* — turning an old laptop into a self-hosted server (Ubuntu Server, Docker, Tailscale)
-- 📸 **Instagram-like web app** — a social network clone built from scratch
+### Ce que j'utilise
 
-## 🧰 Tech
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00878F?style=flat&logo=arduino&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-
-## 📫 Contact
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Amine%20Jebali-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amine-jebali-888993399)
-[![Portfolio](https://img.shields.io/badge/Portfolio-ukiyoaj.github.io-111111?style=flat&logo=githubpages&logoColor=white)](https://ukiyoaj.github.io)
+Python, JavaScript, Java, C++ (Arduino), HTML et CSS, Bash, Git, Docker, Linux, Blender, Unreal Engine 5.
